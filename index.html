@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solar System Quiz</title>
+
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="main.js"></script>
+  </head>
+
+  <body>
+    <div class="main">
+      <h1>Solar System Quiz</h1>
+      <hr />
+
+      <h2>Question 1</h2>
+      <p>What is the hottest planet in our solar system?</p>
+      <p>
+        Answer: <input type="text" id="input1" /> <span id="feedback1"></span>
+      </p>
+      <hr />
+
+      <h2>Question 2</h2>
+      <img src="img/pluto.jpg" alt="Dwarf planet picture" />
+      <p>Which former planet got classified as a dwarf planet in 2006?</p>
+      <p>
+        Answer: <input type="text" id="input2" /> <span id="feedback2"></span>
+      </p>
+      <hr />
+
+      <h2>Question 3</h2>
+      <p>Which planet has the most moons?</p>
+      <p>
+        Answer: <input type="text" id="input3" /> <span id="feedback3"></span>
+      </p>
+      <hr />
+
+      <h2>Question 4</h2>
+      <img src="img/mars-moons.png" alt="Mars moons picture" />
+      <p>Name any one of Mars' moons.</p>
+      <p>
+        Answer: <input type="text" id="input4" /> <span id="feedback4"></span>
+      </p>
+      <hr />
+
+      <button id="submit-btn">Mark Quiz</button>
+      <p>
+        Your Score: <span id="totalMark">--</span>/4 (<span id="percentMark"
+          >--</span
+        >%)
+      </p>
+      <p><span id="testFeedback"></span></p>
+      <hr />
+
+      <p>
+        Visit
+        <a href="https://science.nasa.gov/solar-system/" target="_blank"
+          >nasa.gov</a
+        >
+        to learn more about the solar system!
+      </p>
+    </div>
+  </body>
+</html>
